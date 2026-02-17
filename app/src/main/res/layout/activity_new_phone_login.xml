@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/backgroundisreal"
+    android:focusableInTouchMode="true"
+    tools:context=".NewPhoneLoginActivity">
+
+
+    <!--<include layout="@layout/layout_login"/>-->
+
+    <LinearLayout
+        android:id="@+id/loginLinearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="8dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_horizontal"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/chatiano" />
+
+        <TextView
+            android:id="@+id/titleTextVIew"
+            style="@style/loginHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorPrimary"
+            android:fontFamily="sans-serif-thin"
+            android:layout_marginTop="@dimen/loginViewsMargin"
+            android:text="Register" />
+
+        <TextView
+            android:id="@+id/countryTextView"
+            style="@style/parent"
+            android:layout_marginStart="3dp"
+            android:layout_marginTop="20dp"
+            android:maxLines="1"
+            android:text="Choose Country"
+            android:textSize="15sp" />
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/textInputName"
+            style="@style/parent"
+            android:layout_marginTop="20dp"
+            app:counterEnabled="true"
+            app:counterMaxLength="15"
+            app:errorEnabled="true">
+
+            <android.support.design.widget.TextInputEditText
+                style="@style/modifiedEditText"
+                android:hint="@string/login_name_hint"
+                android:inputType="textPersonName"
+                android:maxLines="1"
+                android:textSize="15sp" />
+        </android.support.design.widget.TextInputLayout>
+
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/textInputMobile"
+            style="@style/parent"
+            app:counterEnabled="true"
+            app:counterMaxLength="15"
+            android:layout_marginTop="5dp"
+            app:errorEnabled="true">
+
+            <android.support.design.widget.TextInputEditText
+                style="@style/modifiedEditText"
+                android:hint="@string/login_mobile_number_hint"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textSize="15sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/textInputVerification"
+            style="@style/parent"
+            android:layout_marginTop="10dp"
+            android:visibility="gone">
+
+            <android.support.design.widget.TextInputEditText
+                style="@style/modifiedEditText"
+                android:hint="Verification Code"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textSize="15sp"/>
+        </android.support.design.widget.TextInputLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/textInputEmail"
+            style="@style/parent"
+            android:layout_marginTop="0dp"
+            app:errorEnabled="true">
+
+            <android.support.design.widget.TextInputEditText
+                style="@style/modifiedEditText"
+                android:hint="@string/login_email_hint"
+                android:inputType="textEmailAddress"
+                android:maxLines="1"
+                android:textSize="15sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp">
+
+            <android.support.v7.widget.SwitchCompat
+                android:id="@+id/switchInLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:textOff="F"
+                android:textOn="M"
+                android:thumb="@drawable/thumb"
+                app:showText="true"
+                app:track="@drawable/track" />
+
+            <Button
+                android:id="@+id/sig_ver_log_btn"
+                style="@style/loginButton"
+                android:layout_gravity="end"
+                android:layout_marginStart="120dp"
+                android:layout_marginTop="10dp"
+                android:text="SignUp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/loginTextView"
+            style="@style/parent"
+            android:layout_marginTop="@dimen/loginViewsMargin"
+            android:clickable="true"
+            android:text="@string/login_signUp_hint"
+            android:textAlignment="textEnd"
+            android:textColor="@color/colorPrimary"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</LinearLayout>

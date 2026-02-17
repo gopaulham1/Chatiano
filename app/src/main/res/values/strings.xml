@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ChatAbroad</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+
+
+    <string name="login_email_hint">Email</string>
+    <string name="login_signUp_hint">Already Have an Account? Login</string>
+    <string name="login_name_hint">Name</string>
+    <string name="login_mobile_number_hint">Mobile Number</string>
+    <string name="content_description"> </string>
+    <string name="scope_contact_only">Seen by contacts only</string>
+    <string name="scope_anyone">Seen by anyone</string>
+
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+</resources>

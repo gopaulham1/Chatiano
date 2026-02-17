@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundFragment"
+    tools:context=".DetailedSettingsActivity">
+
+    <include
+        android:id="@+id/detailed_settings_toolbar"
+        layout="@layout/app_bar_layout">
+    </include>
+
+    <TextView
+        android:id="@+id/main_heading_1_account"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/detailed_settings_toolbar"
+        android:background="@drawable/border_bottom"
+        android:drawablePadding="10dp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="Account"
+        android:textStyle="bold"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+    <Switch
+        android:id="@+id/sub_heading_1_seen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main_heading_1_account"
+        android:layout_marginTop="20dp"
+        android:drawableStart="@drawable/ic_accessibility"
+        android:drawablePadding="20dp"
+        android:gravity="start"
+        android:padding="20dp"
+        android:onClick="buttonIsClicked"
+        android:text="@string/scope_contact_only"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/sub_heading_2_block"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sub_heading_1_seen"
+        android:drawableStart="@drawable/ic_block"
+        android:drawablePadding="20dp"
+        android:onClick="buttonIsClicked"
+        android:gravity="start"
+        android:padding="20dp"
+        android:text="Blocked..."
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/sub_heading_2_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sub_heading_2_block"
+        android:drawableStart="@drawable/ic_lock"
+        android:drawablePadding="20dp"
+        android:onClick="buttonIsClicked"
+        android:gravity="start"
+        android:padding="20dp"
+        android:text="Set Login Password (Required)"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+
+    <TextView
+        android:id="@+id/main_heading_2_chats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sub_heading_2_password"
+        android:background="@drawable/border_bottom"
+        android:drawablePadding="10dp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="Chats"
+        android:textColor="#fff"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sub_heading_4_wallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main_heading_2_chats"
+        android:drawableStart="@drawable/ic_wallpaper"
+        android:drawablePadding="20dp"
+        android:gravity="start"
+        android:onClick="buttonIsClicked"
+        android:padding="20dp"
+        android:text="Wallpaper"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/main_heading_3_notifications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sub_heading_4_wallpaper"
+        android:background="@drawable/border_bottom"
+        android:drawablePadding="10dp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="Notifications"
+        android:textColor="#fff"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sub_heading_5_private_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main_heading_3_notifications"
+        android:drawableStart="@drawable/ic_person"
+        android:drawablePadding="20dp"
+        android:onClick="buttonIsClicked"
+        android:gravity="start"
+        android:padding="20dp"
+        android:text="Private Messages"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/sub_heading_5_group_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sub_heading_5_private_message"
+        android:drawableStart="@drawable/ic_group_black_24dp"
+        android:drawablePadding="20dp"
+        android:onClick="buttonIsClicked"
+        android:gravity="start"
+        android:padding="20dp"
+        android:text="Group Chats"
+        android:textColor="#fff"
+        android:textSize="18sp" />
+
+
+</RelativeLayout>

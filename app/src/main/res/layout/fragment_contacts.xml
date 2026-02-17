@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/backgroundFragment"
+    tools:context=".ContactsFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/contacts_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="1dp" />
+
+    <com.nightonke.boommenu.BoomMenuButton
+        android:id="@+id/boom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginBottom="60dp"
+        android:layout_marginEnd="40dp"
+        app:bmb_normalColor="#808080"
+        app:bmb_highlightedColor="@android:color/holo_blue_dark"
+        app:bmb_buttonEnum="textOutsideCircle"
+        app:bmb_piecePlaceEnum="piecePlace_share"
+        app:bmb_buttonPlaceEnum="buttonPlace_sc_4_1"
+        app:bmb_showMoveEaseEnum="outExpo"
+        app:bmb_showScaleEaseEnum="outExpo"
+        app:bmb_showRotateEaseEnum="outExpo"
+        app:bmb_hideMoveEaseEnum="inExpo"
+        app:bmb_hideScaleEaseEnum="inExpo"
+        app:bmb_hideRotateEaseEnum="inExpo"
+        />
+
+    <android.support.design.widget.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginBottom="80dp"
+        android:layout_marginEnd="56dp"
+        android:src="@drawable/ic_refresh"
+        app:fabSize="mini"
+        app:backgroundTint="@color/colorPrimary"
+        android:elevation="6dp"
+        android:visibility="gone"
+        android:id="@+id/fab"/>
+
+
+</RelativeLayout>

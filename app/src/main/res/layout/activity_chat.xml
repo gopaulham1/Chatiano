@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/darker_gray"
+    tools:context=".ChatActivity"
+    android:id="@+id/chat_activity_background">
+
+    <include
+        android:id="@+id/chat_toolbar"
+        layout="@layout/app_bar_layout">
+
+    </include>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/private_messages_list_of_users"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/chat_linear_layout"
+        android:layout_below="@id/chat_toolbar"
+        android:layout_marginBottom="6dp">
+
+    </android.support.v7.widget.RecyclerView>
+
+    <RelativeLayout
+        android:id="@+id/chat_linear_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+
+        android:background="@drawable/rounded_edit_texts"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/send_files_btn"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="5dp"
+            android:background="@color/trans"
+            android:backgroundTint="@android:color/white"
+            android:contentDescription="@string/content_description"
+            android:src="@drawable/ic_attach_file" />
+
+        <EditText
+            android:id="@+id/input_message"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_toEndOf="@id/send_files_btn"
+            android:background="@drawable/rounded_edit_texts"
+            android:hint="Type message here.."
+            android:textColor="@color/colorPrimary"
+            android:inputType="text"
+            android:maxLines="5"
+            android:padding="15dp"
+            android:textColorHint="#000" />
+
+        <RelativeLayout
+            android:layout_width="121dp"
+            android:layout_height="64dp"
+            android:layout_marginEnd="10dp"
+            android:layout_toRightOf="@id/input_message"
+            android:layout_alignParentEnd="true">
+
+            <ImageButton
+                android:id="@+id/send_message_btn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/trans"
+                android:contentDescription="@string/content_description"
+                android:src="@drawable/send_message" />
+
+            <ImageButton
+                android:id="@+id/micky"
+                android:layout_width="85dp"
+                android:layout_height="56dp"
+                android:layout_alignParentEnd="true"
+                android:layout_toEndOf="@id/send_message_btn"
+                android:background="@color/trans"
+                android:contentDescription="@string/content_description"
+                android:paddingRight="15dp"
+                android:src="@drawable/ic_mic_black_24dp" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>
