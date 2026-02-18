@@ -13,3 +13,4 @@
 .externalNativeBuild
 app/src/main/res/raw/credentials.json
 app/src/main/res/raw/credentials.json
+app/google-services.json
